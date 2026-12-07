@@ -1,0 +1,240 @@
+{
+ "_note": "DEMO DATA. Names, addresses and phone numbers are fictional placeholders, not real facilities.",
+ "center": [
+  21.4934,
+  86.9337
+ ],
+ "facilities": [
+  {
+   "id": 1,
+   "name": "Riverside General Hospital (Demo)",
+   "type": "hospital",
+   "lat": 21.501,
+   "lng": 86.9257,
+   "address": "12 Demo Avenue, Riverside District, Baleshwar",
+   "phone": "+00 000 000 0001",
+   "open24": true,
+   "services": [
+    "Emergency care",
+    "Surgery",
+    "Maternity",
+    "Radiology",
+    "ICU"
+   ]
+  },
+  {
+   "id": 2,
+   "name": "Northgate Medical Centre (Demo)",
+   "type": "hospital",
+   "lat": 21.5275,
+   "lng": 86.9477,
+   "address": "45 Sample Road, Northgate, Baleshwar",
+   "phone": "+00 000 000 0002",
+   "open24": true,
+   "services": [
+    "Cardiology",
+    "Orthopedics",
+    "Emergency care",
+    "Pediatrics"
+   ]
+  },
+  {
+   "id": 3,
+   "name": "Lakeview Community Hospital (Demo)",
+   "type": "hospital",
+   "lat": 21.4715,
+   "lng": 86.9097,
+   "address": "8 Example Lane, Lakeview, Baleshwar",
+   "phone": "+00 000 000 0003",
+   "open24": false,
+   "services": [
+    "General medicine",
+    "Dental",
+    "Physiotherapy",
+    "Radiology"
+   ]
+  },
+  {
+   "id": 4,
+   "name": "Eastside Specialty Hospital (Demo)",
+   "type": "hospital",
+   "lat": 21.4845,
+   "lng": 86.9897,
+   "address": "77 Placeholder Street, Eastside, Baleshwar",
+   "phone": "+00 000 000 0004",
+   "open24": false,
+   "services": [
+    "Oncology",
+    "Neurology",
+    "Surgery",
+    "Dialysis"
+   ]
+  },
+  {
+   "id": 5,
+   "name": "Greenleaf Family Clinic (Demo)",
+   "type": "clinic",
+   "lat": 21.5095,
+   "lng": 86.9397,
+   "address": "3 Test Court, Greenleaf, Baleshwar",
+   "phone": "+00 000 000 0005",
+   "open24": false,
+   "services": [
+    "Family medicine",
+    "Vaccination",
+    "Health check-ups"
+   ]
+  },
+  {
+   "id": 6,
+   "name": "Sunrise Skin & Wellness Clinic (Demo)",
+   "type": "clinic",
+   "lat": 21.4785,
+   "lng": 86.9547,
+   "address": "21 Mock Plaza, Sunrise Park, Baleshwar",
+   "phone": "+00 000 000 0006",
+   "open24": false,
+   "services": [
+    "Dermatology",
+    "Nutrition counselling",
+    "Vaccination"
+   ]
+  },
+  {
+   "id": 7,
+   "name": "Harmony Child Care Clinic (Demo)",
+   "type": "clinic",
+   "lat": 21.5205,
+   "lng": 86.9047,
+   "address": "60 Sample Garden, Harmony Nagar, Baleshwar",
+   "phone": "+00 000 000 0007",
+   "open24": false,
+   "services": [
+    "Pediatrics",
+    "Vaccination",
+    "Child nutrition"
+   ]
+  },
+  {
+   "id": 8,
+   "name": "CityCare Pharmacy (Demo)",
+   "type": "pharmacy",
+   "lat": 21.4975,
+   "lng": 86.9497,
+   "address": "5 Central Market, Baleshwar",
+   "phone": "+00 000 000 0008",
+   "open24": true,
+   "services": [
+    "Prescription medicines",
+    "Home delivery",
+    "First-aid supplies"
+   ]
+  },
+  {
+   "id": 9,
+   "name": "WellSpring Pharmacy (Demo)",
+   "type": "pharmacy",
+   "lat": 21.5155,
+   "lng": 86.9197,
+   "address": "19 Sample Bazaar, Westend, Baleshwar",
+   "phone": "+00 000 000 0009",
+   "open24": false,
+   "services": [
+    "Prescription medicines",
+    "Health devices",
+    "Vitamins"
+   ]
+  },
+  {
+   "id": 10,
+   "name": "Southpoint Chemist (Demo)",
+   "type": "pharmacy",
+   "lat": 21.4645,
+   "lng": 86.9347,
+   "address": "2 Example Circle, Southpoint, Baleshwar",
+   "phone": "+00 000 000 0010",
+   "open24": false,
+   "services": [
+    "Prescription medicines",
+    "Home delivery"
+   ]
+  },
+  {
+   "id": 11,
+   "name": "PrimeLab Diagnostics (Demo)",
+   "type": "laboratory",
+   "lat": 21.5055,
+   "lng": 86.9647,
+   "address": "14 Mock Tower, Lab Street, Baleshwar",
+   "phone": "+00 000 000 0011",
+   "open24": false,
+   "services": [
+    "Blood tests",
+    "Radiology",
+    "Home sample collection"
+   ]
+  },
+  {
+   "id": 12,
+   "name": "ClearView Imaging Centre (Demo)",
+   "type": "laboratory",
+   "lat": 21.4895,
+   "lng": 86.8947,
+   "address": "33 Placeholder Park, Westend, Baleshwar",
+   "phone": "+00 000 000 0012",
+   "open24": false,
+   "services": [
+    "MRI",
+    "CT scan",
+    "Ultrasound",
+    "Radiology"
+   ]
+  },
+  {
+   "id": 13,
+   "name": "BioCheck Pathology Lab (Demo)",
+   "type": "laboratory",
+   "lat": 21.5345,
+   "lng": 86.9297,
+   "address": "9 Sample Heights, Northgate, Baleshwar",
+   "phone": "+00 000 000 0013",
+   "open24": true,
+   "services": [
+    "Blood tests",
+    "Pathology",
+    "Home sample collection"
+   ]
+  },
+  {
+   "id": 14,
+   "name": "RapidResponse Emergency Unit (Demo)",
+   "type": "emergency",
+   "lat": 21.4865,
+   "lng": 86.9267,
+   "address": "1 Demo Junction, Central, Baleshwar",
+   "phone": "+00 000 000 0014",
+   "open24": true,
+   "services": [
+    "Ambulance dispatch",
+    "Trauma care",
+    "Emergency care",
+    "ICU"
+   ]
+  },
+  {
+   "id": 15,
+   "name": "Highway Trauma Point (Demo)",
+   "type": "emergency",
+   "lat": 21.5125,
+   "lng": 86.9767,
+   "address": "Mile 4, Example Highway, Baleshwar",
+   "phone": "+00 000 000 0015",
+   "open24": true,
+   "services": [
+    "Trauma care",
+    "Ambulance dispatch",
+    "Emergency care"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MediMap | Healthcare Interactive Map</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <aside class="sidebar" id="sidebar">
+    <div class="brand"><i class="fa-solid fa-heart-pulse"></i><span>MediMap</span></div>
+    <nav>
+      <button class="nav-btn active" data-view="map"><i class="fa-solid fa-map-location-dot"></i>Map explorer</button>
+      <button class="nav-btn" data-view="emergency"><i class="fa-solid fa-truck-medical"></i>Emergency</button>
+      <button class="nav-btn" data-view="stats"><i class="fa-solid fa-chart-pie"></i>Statistics</button>
+    </nav>
+    <button id="themeBtn" class="theme-btn"><i class="fa-solid fa-moon"></i><span>Dark mode</span></button>
+    <p class="demo-note">All facilities are demo data, not real places.</p>
+  </aside>
+
+  <main>
+    <header class="topbar">
+      <button id="menuBtn" class="icon-btn menu-btn" aria-label="Open menu"><i class="fa-solid fa-bars"></i></button>
+      <div class="search">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input id="searchInput" type="search" placeholder="Search by name, address or service" aria-label="Search facilities">
+        <button id="clearSearch" class="icon-btn" aria-label="Clear search" hidden><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <button id="locateBtn" class="btn primary"><i class="fa-solid fa-location-crosshairs"></i><span>My location</span></button>
+    </header>
+    <div id="toast" class="toast" role="status"></div>
+
+    <section id="view-map" class="view active">
+      <div class="chips" id="chips"></div>
+      <div class="toolbar">
+        <label class="check"><input type="checkbox" id="openOnly"> Open 24/7 only</label>
+        <label>Sort by
+          <select id="sortSel"><option value="name">Name (A-Z)</option><option value="distance">Distance</option></select>
+        </label>
+        <span id="count"></span>
+      </div>
+      <div class="map-layout">
+        <div class="list" id="list"></div>
+        <div class="map-wrap">
+          <div id="map"></div>
+          <aside id="details" class="details" aria-live="polite"></aside>
+        </div>
+      </div>
+    </section>
+
+    <section id="view-emergency" class="view">
+      <div class="alert-banner"><i class="fa-solid fa-triangle-exclamation"></i>
+        <div><strong>Life-threatening emergency?</strong> Call your local emergency number right away. This page lists demo facilities that handle urgent care.</div>
+      </div>
+      <div class="tips">
+        <div><i class="fa-solid fa-phone-volume"></i><h4>Call first</h4><p>Dial your local emergency number before travelling.</p></div>
+        <div><i class="fa-solid fa-location-dot"></i><h4>Share your location</h4><p>Use "My location" so responders can find you.</p></div>
+        <div><i class="fa-solid fa-hand"></i><h4>Stay still</h4><p>Do not move someone with a suspected spine injury.</p></div>
+        <div><i class="fa-solid fa-notes-medical"></i><h4>Bring details</h4><p>Have medicines, allergies and ID ready.</p></div>
+      </div>
+      <div class="grid" id="emergencyList"></div>
+    </section>
+
+    <section id="view-stats" class="view">
+      <div class="kpis" id="kpis"></div>
+      <div class="charts">
+        <div class="panel"><h3>Facilities by category</h3><div class="chart-box"><canvas id="typeChart"></canvas></div></div>
+        <div class="panel"><h3>Most common services</h3><div class="chart-box"><canvas id="serviceChart"></canvas></div></div>
+        <div class="panel"><h3>24/7 availability by category</h3><div class="chart-box"><canvas id="openChart"></canvas></div></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+  <script src="js/hospitals.js"></script>
+  <script src="js/map.js"></script>
+  <script src="js/filters.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/statistics.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
